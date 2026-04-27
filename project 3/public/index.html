@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Election Process Education Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Election Process Education Assistant</h1>
+      <p>Learn the timeline, prepare your voting plan, and ask election questions.</p>
+    </header>
+
+    <main>
+      <section aria-labelledby="assistant-heading" class="card">
+        <h2 id="assistant-heading">Ask the Assistant</h2>
+        <form id="assistant-form">
+          <label for="question">Your question</label>
+          <textarea id="question" name="question" rows="3" required maxlength="500" placeholder="Example: How early should I request a mail ballot?"></textarea>
+          <button type="submit">Get Answer</button>
+        </form>
+        <article aria-live="polite" id="assistant-response" class="response"></article>
+      </section>
+
+      <section aria-labelledby="timeline-heading" class="card">
+        <h2 id="timeline-heading">Election Timeline</h2>
+        <ol id="timeline-list"></ol>
+      </section>
+
+      <section aria-labelledby="quiz-heading" class="card">
+        <h2 id="quiz-heading">Readiness Quiz</h2>
+        <form id="quiz-form">
+          <fieldset>
+            <legend>Have you checked your voter registration status?</legend>
+            <label><input type="radio" name="reg" value="yes" required /> Yes</label>
+            <label><input type="radio" name="reg" value="no" /> No</label>
+          </fieldset>
+          <fieldset>
+            <legend>Do you know your voting method (mail, early, Election Day)?</legend>
+            <label><input type="radio" name="method" value="yes" required /> Yes</label>
+            <label><input type="radio" name="method" value="no" /> No</label>
+          </fieldset>
+          <fieldset>
+            <legend>Do you know your deadline and required identification?</legend>
+            <label><input type="radio" name="deadline" value="yes" required /> Yes</label>
+            <label><input type="radio" name="deadline" value="no" /> No</label>
+          </fieldset>
+          <button type="submit">Check Readiness</button>
+        </form>
+        <p id="quiz-result" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="/main.js" defer></script>
+  </body>
+</html>

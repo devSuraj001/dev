@@ -1,0 +1,15 @@
+{
+  "name": "election-process-education-assistant",
+  "version": "1.0.0",
+  "description": "Interactive assistant for understanding election process, timelines, and steps.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
