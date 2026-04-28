@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Election Process Education Assistant</title>
+  <meta name="description" content="An interactive assistant to help you understand the election process, timelines, and voting steps.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Election Process Assistant</h1>
+      <p>Ask me anything about how elections work!</p>
+    </header>
+
+    <main>
+      <!-- Chat interface -->
+      <section class="chat-container">
+        <!-- Live region for screen readers to announce new messages -->
+        <div id="chat-history" class="chat-history" aria-live="polite" aria-atomic="false">
+          <!-- Initial greeting -->
+          <div class="message ai-message">
+            <p>Hello! I am your Election Process Assistant. I can help you understand voting timelines, requirements, and steps to participate in elections. What would you like to know?</p>
+          </div>
+        </div>
+
+        <form id="chat-form" class="chat-input-area">
+          <label for="user-input" class="visually-hidden">Type your question here</label>
+          <input
+            type="text"
+            id="user-input"
+            name="user-input"
+            placeholder="e.g., How do I register to vote?"
+            required
+            aria-required="true"
+            autocomplete="off"
+          />
+          <button type="submit" id="send-button" aria-label="Send message">Send</button>
+        </form>
+        <div id="loading-indicator" class="loading-indicator hidden" aria-live="polite">
+          <p>Assistant is typing...</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Educational tool for election processes.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
